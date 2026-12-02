@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "ym-d4-sub100k-curlmismatch-b64-su3-mcrg: First Infinite-Volume Unified Covariant Balaban Existence < 100,000 & Curl-Mismatch Contraction, First B_64 & SU(3) B_16 Zero-Seed Proofs, and Live SU(3) D4_Sym_Square MC + 2-Step MCRG Flow"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluís"
+    email: "editor@airr.science"
+date-released: "2026-12-02"
+license: "MIT"
+repository-code: "https://github.com/lluiseriksson/ym-d4-sub100k-curlmismatch-b64-su3-mcrg"
